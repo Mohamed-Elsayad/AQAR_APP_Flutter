@@ -1,0 +1,44 @@
+name: my_first_app
+description: "A Real Estate Flutter App."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.2
+
+  # Networking
+  dio: ^5.7.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Storage
+  shared_preferences: ^2.3.2
+
+  # Image & File Handling
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  cached_network_image: ^3.4.1
+
+  # Utilities
+  intl: ^0.19.0
+  url_launcher: ^6.3.0
+
+  # Realtime (Socket.IO)
+  socket_io_client: ^2.0.3+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
